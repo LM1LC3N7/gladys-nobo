@@ -31,3 +31,5 @@ See [CLAUDE.md](CLAUDE.md) for the architecture and the rules, and
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Nobø, Nobø Energy Control and their logo are trademarks of Glen Dimplex Nordic AS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Glen Dimplex Nordic AS.

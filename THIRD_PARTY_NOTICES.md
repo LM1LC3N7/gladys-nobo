@@ -19,5 +19,5 @@ official document of the manufacturer only:
 No code of another project was read, copied nor ported. As the document asks,
 this integration is not officially supported nor endorsed by Glen Dimplex
 Nordic AS, and its authors are not official partners of Glen Dimplex Nordic AS.
-"Nobø" and "Nobø Energy Control" are trademarks of their owners, named only to
-say what this integration talks to.
+
+Nobø, Nobø Energy Control and their logo are trademarks of Glen Dimplex Nordic AS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Glen Dimplex Nordic AS.

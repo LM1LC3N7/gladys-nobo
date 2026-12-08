@@ -40,6 +40,7 @@ Handoff document: what is done, what was decided, what comes next.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (white SVG, dark card) from https://www.nobo.no/img/logo/NOBO_white.svg, used in the site header; owner Glen Dimplex Nordic AS read in the footer of https://nobo.no/ (terms https://www.gdhv.com/no/bruksvilkar: general IP clause, no logo rule).
 - **Version 0.1.0** set by hand in package.json, package-lock.json, the
   manifest and `docker_image`.
 - **Source**: the official document only (archive.org copy, version 4 of

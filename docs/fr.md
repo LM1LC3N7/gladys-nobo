@@ -118,3 +118,5 @@ Le numéro de série n'apparaît ni dans les journaux, ni dans les états, ni da
 chiffres, que le hub annonce lui-même sur votre réseau, nomment le hub.
 `/data` garde les commandes « absent » en attente, l'heure du dernier essai de
 connexion et, après un refus, 8 bits d'une empreinte salée du numéro refusé.
+
+Nobø, Nobø Energy Control et leur logo sont des marques de Glen Dimplex Nordic AS. Cette intégration est non officielle, sans lien avec Glen Dimplex Nordic AS ni approuvée par Glen Dimplex Nordic AS.

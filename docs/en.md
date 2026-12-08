@@ -112,3 +112,5 @@ only its first 9 digits, which the hub announces itself on your network, name
 the hub. `/data` holds the away commands waiting, the time of the last
 connection attempt and, after a refusal, 8 bits of a salted hash of the
 refused serial number.
+
+Nobø, Nobø Energy Control and their logo are trademarks of Glen Dimplex Nordic AS. This integration is unofficial and is not affiliated with, endorsed or sponsored by Glen Dimplex Nordic AS.
